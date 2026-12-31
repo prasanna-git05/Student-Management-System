@@ -137,11 +137,6 @@ The application stores the following student information:
 - Improved dashboard analytics
 - Responsive UI design
 
-## 👩‍💻 Author
-
-**Vaishnavi**
-
-GitHub: [mundruvaishnavi8](https://github.com/mundruvaishnavi8)
 
 ## 📌 Project Purpose
 
